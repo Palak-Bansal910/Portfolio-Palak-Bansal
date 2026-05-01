@@ -1,26 +1,27 @@
 const projects = [
   {
-    title: 'Phishing Detection System',
+    title: '-AnomalyX-Satellite Anomaly Detection System',
     description:
-      'A machine learning pipeline that detects phishing attempts using NLP and BERT embeddings, enriched with LLM-assisted feature interpretation for robust threat analysis.',
-    stack: ['Python', 'BERT', 'LLM'],
-    github: 'https://github.com/your-username/phishing-detection',
-    demo: 'https://example.com/phishing-demo',
+      'A machine learning pipeline that detects anomalies in satellite imagery using deep learning techniques and computer vision algorithms.',
+    stack: ['Python', 'TensorFlow', 'OpenCV'],
+    github: 'https://github.com/Palak-Bansal910/satellite-anomaly-`detection',
+    demo: 'https://example.com/satellite-anomaly-detection',
   },
   {
-    title: 'Secure Backend Platform',
+    title: 'AI Resume Analyzer',
     description:
-      'A full-stack backend solution built with Node.js and MongoDB for reliable data handling, authentication, and scalable API integrations.',
+      '•	Automated resume screening logic to simulate real-world recruitment workflows',
     stack: ['Node.js', 'MongoDB', 'Express'],
-    github: 'https://github.com/your-username/backend-platform',
+    github: 'https://github.com/Palak-Bansal910/ai-resume-analyzer',
+    demo: 'https://example.com/ai-resume-analyzer',
   },
   {
-    title: 'Hackathon AI Assistant',
+    title: 'CareRoute',
     description:
-      'An AI-powered assistant created during a hackathon to solve real-world workflow challenges, combining NLP, predictive modeling, and actionable insights.',
+      'An AI-powered assistant created during a hackathon to solve real world problem of finding the right healthcare provider. It uses natural language processing to understand user queries and provides personalized recommendations based on symptoms, location, and user preferences.',
     stack: ['AI', 'NLP', 'React'],
-    github: 'https://github.com/your-username/hackathon-assistant',
-    demo: 'https://example.com/hackathon-assistant',
+    github: 'https://github.com/ridhima-2412/careroute',
+    demo: 'https://example.com/careroute',
   },
 ];
 
