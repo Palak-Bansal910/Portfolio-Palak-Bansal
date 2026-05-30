@@ -7,7 +7,8 @@ export const navLinks = [
 ];
 
 export const socialLinks = {
-  email: 'palak@example.com',
-  linkedin: 'https://www.linkedin.com/in/palak',
-  github: 'https://github.com/your-username',
+  email: 'palakbansal910@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/palak-bansal',
+  github: 'https://github.com/Palak-Bansal910',
+  resume: '/Palak-Bansal-Resume.docx',
 };

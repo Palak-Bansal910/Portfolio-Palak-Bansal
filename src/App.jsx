@@ -9,7 +9,13 @@ import { motion } from 'framer-motion';
 
 const App = () => {
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 selection:bg-cyan-400 selection:text-slate-950">
+    <div
+      className="min-h-screen bg-slate-950 text-slate-100 selection:bg-cyan-400 selection:text-slate-950"
+      style={{
+        backgroundImage:
+          'radial-gradient(circle at top, rgba(34,211,238,0.16), transparent 25%), radial-gradient(circle at bottom right, rgba(56,189,248,0.07), transparent 18%)',
+      }}
+    >
       <Navbar />
       <main className="scroll-smooth">
         <Hero />

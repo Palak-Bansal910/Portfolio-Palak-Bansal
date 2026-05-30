@@ -13,25 +13,35 @@ const Hero = () => {
             transition={{ duration: 0.7, ease: 'easeOut' }}
             className="space-y-8"
           >
-            <p className="text-sm uppercase tracking-[0.3em] text-cyan-300">Hello, I&apos;m Palak</p>
+            <p className="text-sm uppercase tracking-[0.3em] text-cyan-300">
+              Computer Science Engineering Student
+            </p>
             <h1 className="max-w-3xl text-4xl font-semibold leading-tight text-slate-100 sm:text-6xl">
-              CSE Student | AI & Cybersecurity Enthusiast
+              Building AI-driven full-stack systems, secure backend services, and automation tools for real-world impact.
             </h1>
             <p className="max-w-2xl text-lg leading-8 text-slate-300 sm:text-xl">
-              Building intelligent systems that solve real-world problems with machine learning, secure backend foundations, and thoughtful automation.
+              I combine AI, backend development, cybersecurity thinking, and hackathon energy to build practical products that solve real problems.
             </p>
-            <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
+            <div className="grid gap-4 sm:auto-cols-auto sm:grid-flow-col sm:justify-start">
               <a
                 href="#projects"
                 className="inline-flex items-center justify-center rounded-3xl bg-cyan-400 px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-300"
               >
-                Explore projects
+                View projects
               </a>
               <a
                 href={`mailto:${socialLinks.email}`}
                 className="inline-flex items-center justify-center rounded-3xl border border-slate-700 px-6 py-3 text-sm text-slate-100 transition hover:border-cyan-300 hover:text-cyan-300"
               >
                 Contact me
+              </a>
+              <a
+                href={socialLinks.resume}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center justify-center rounded-3xl border border-cyan-500/30 bg-slate-950/90 px-6 py-3 text-sm text-cyan-300 transition hover:border-cyan-300 hover:bg-slate-900"
+              >
+                Download resume
               </a>
             </div>
           </motion.div>
