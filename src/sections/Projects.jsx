@@ -5,6 +5,7 @@ import projects from '../data/projects.js';
 
 const Projects = () => {
   const [activeCategory, setActiveCategory] = useState('All');
+  const [selectedProject, setSelectedProject] = useState(null);
 
   const categories = useMemo(
     () => ['All', ...new Set(projects.map((project) => project.category))],
@@ -17,16 +18,17 @@ const Projects = () => {
       : projects.filter((project) => project.category === activeCategory);
 
   return (
-    <SectionWrapper id="projects" title="Projects">
-      <div className="mb-8 flex flex-wrap items-center gap-3">
+    <SectionWrapper id="projects" title="Selected work">
+      <div className="projects-heading"><div><p className="display-copy">Built with purpose, <span>not just polish.</span></p></div><p className="body-copy">A selection of AI, data, and full-stack work focused on real-world problems.</p></div>
+      <div className="project-filters">
         {categories.map((category) => (
           <button
             key={category}
             type="button"
-            className={`rounded-full px-4 py-2 text-sm font-medium transition ${
+            className={`filter-button ${
               activeCategory === category
-                ? 'bg-cyan-400 text-slate-950'
-                : 'border border-slate-700 text-slate-300 hover:border-cyan-300 hover:text-cyan-200'
+                ? 'selected'
+                : ''
             }`}
             onClick={() => setActiveCategory(category)}
           >
@@ -34,11 +36,26 @@ const Projects = () => {
           </button>
         ))}
       </div>
-      <div className="grid gap-6 xl:grid-cols-3 lg:grid-cols-2">
+      <div className="projects-grid">
         {filteredProjects.map((project) => (
-          <ProjectCard key={project.title} project={project} />
+          <ProjectCard key={project.title} project={project} onOpen={() => setSelectedProject(project)} />
         ))}
       </div>
+      {selectedProject && (
+        <div className="modal-backdrop" role="presentation" onClick={() => setSelectedProject(null)}>
+          <div className="project-modal" role="dialog" aria-modal="true" aria-labelledby="project-title" onClick={(event) => event.stopPropagation()}>
+            <button className="modal-close" onClick={() => setSelectedProject(null)} aria-label="Close project details">×</button>
+            <p className="card-label">{selectedProject.category}</p><h2 id="project-title">{selectedProject.title}</h2>
+            <p className="body-copy">{selectedProject.description}</p>
+            <div className="modal-section"><strong>Problem solved</strong><p>{selectedProject.problem}</p></div>
+            <div className="skill-pills">{selectedProject.stack.map((tech) => <span key={tech}>{tech}</span>)}</div>
+            <div className="hero-actions">
+              {selectedProject.github !== '#' && <a className="button button-primary" href={selectedProject.github} target="_blank" rel="noreferrer">View on GitHub ↗</a>}
+              {selectedProject.demo !== '#' && <a className="button button-ghost" href={selectedProject.demo} target="_blank" rel="noreferrer">Open demo ↗</a>}
+            </div>
+          </div>
+        </div>
+      )}
     </SectionWrapper>
   );
 };

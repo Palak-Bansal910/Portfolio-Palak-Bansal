@@ -2,36 +2,20 @@ import SectionWrapper from '../components/SectionWrapper.jsx';
 
 const About = () => {
   return (
-    <SectionWrapper id="about" title="About">
-      <div className="grid gap-8 lg:grid-cols-[1.7fr_1fr]">
-        <div className="rounded-[2rem] border border-slate-800 bg-slate-900/80 p-8 shadow-soft backdrop-blur-xl sm:p-10">
-          <div className="space-y-6 text-slate-300">
-            <p>
-              I am a B.Tech Computer Science and Applied Mathematics student at VIPS Technical Campus, building AI-powered full-stack applications, secure backend systems, and cybersecurity-aware solutions.
-            </p>
-            <p>
-              My focus is on real-world problem solving through hackathon-driven rapid prototyping, intelligent automation, and resilient engineering. I bring AI, NLP, and backend workflows together to make systems easier to use and more reliable.
-            </p>
-            <p>
-              I enjoy working on cross-functional projects that require strong debugging, collaborative product thinking, and a clean delivery mindset for internship-ready software.
-            </p>
-          </div>
+    <SectionWrapper id="about" title="About me">
+      <div className="about-layout">
+        <div className="about-lead">
+          <p className="display-copy">I like turning complex ideas into <span>useful, thoughtful software.</span></p>
+          <p className="body-copy">I&apos;m a B.Tech Computer Science & Applied Mathematics student at Vivekananda Institute of Professional Studies, GGSIPU. I work across full-stack software engineering, machine learning workflows, RESTful APIs, and database-backed systems.</p>
+          <p className="body-copy">My projects span AI startup planning, NLP resume analysis, emergency healthcare navigation, satellite anomaly detection, energy forecasting, and DSA practice. I&apos;m seeking an SDE internship or entry-level role where I can keep building reliable, useful software.</p>
         </div>
-        <div className="space-y-5 rounded-[2rem] border border-slate-800 bg-slate-900/80 p-8 shadow-soft backdrop-blur-xl sm:p-10">
-          <div>
-            <p className="text-sm uppercase tracking-[0.24em] text-cyan-300">Education</p>
-            <h3 className="mt-3 text-xl font-semibold text-slate-100">B.Tech in Computer Science & Applied Mathematics</h3>
-            <p className="mt-2 text-slate-300">Vivekananda Institute of Professional Studies, IP University • 2024–2028</p>
-          </div>
-          <div>
-            <p className="text-sm uppercase tracking-[0.24em] text-cyan-300">Core strengths</p>
-            <ul className="mt-4 space-y-3 text-slate-300">
-              <li>AI / ML product engineering and prompt-driven workflows</li>
-              <li>Secure backend systems with API integration and database design</li>
-              <li>Hackathon MVP development and rapid prototyping</li>
-              <li>Cybersecurity-aware design, automation, and debugging</li>
-            </ul>
-          </div>
+        <div className="about-card">
+          <p className="card-label">Currently studying</p>
+          <h3>B.Tech in Computer Science & Applied Mathematics</h3>
+          <p className="muted">Vivekananda Institute of Professional Studies – Technical Campus, GGSIPU · 2024—2028</p>
+          <div className="card-rule" />
+          <p className="card-label">Relevant coursework</p>
+          <div className="focus-list"><span>DSA</span><span>OOP</span><span>DBMS</span><span>Operating Systems</span><span>Computer Networks</span><span>Probability & Statistics</span></div>
         </div>
       </div>
     </SectionWrapper>
