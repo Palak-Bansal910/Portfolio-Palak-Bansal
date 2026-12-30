@@ -1,8 +1,10 @@
 const skills = {
-  Programming: ['C++', 'Python', 'C', 'JavaScript', 'Node.js', 'React.js', 'HTML/CSS'],
-  'Software & Web': ['Full-Stack Development', 'RESTful APIs', 'Express.js', 'Flutter', 'Software Engineering (SDLC)'],
-  'DSA & AI': ['Data Structures & Algorithms', 'Machine Learning', 'Predictive Analytics', 'Classification Algorithms', 'NLP', 'TF-IDF', 'Cosine Similarity'],
-  'Databases & Tools': ['MongoDB', 'DBMS', 'Git', 'GitHub', 'Docker', 'VS Code', 'Power BI', 'MATLAB'],
+  'Programming languages': ['C++', 'Python', 'C', 'JavaScript'],
+  Frontend: ['React.js', 'HTML', 'CSS'],
+  Backend: ['Node.js', 'Express.js', 'REST APIs'],
+  Databases: ['MongoDB', 'DBMS'],
+  Tools: ['Git', 'GitHub', 'Docker', 'VS Code', 'MATLAB', 'Power BI'],
+  'Core concepts & AI': ['DSA', 'OOP', 'Operating Systems', 'Computer Networks', 'Problem-solving', 'Software development', 'Machine Learning', 'NLP', 'Predictive Analytics'],
 };
 
 export default skills;

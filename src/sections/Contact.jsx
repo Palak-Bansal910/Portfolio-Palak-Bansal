@@ -1,17 +1,32 @@
+import { useState } from 'react';
 import SectionWrapper from '../components/SectionWrapper.jsx';
 import { socialLinks } from '../utils/constants.js';
-import { FiMail, FiLinkedin, FiGithub } from 'react-icons/fi';
+import { FiMail, FiLinkedin, FiGithub, FiCopy, FiMapPin } from 'react-icons/fi';
 
 const Contact = () => {
+  const [copyStatus, setCopyStatus] = useState('');
+  const copyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(socialLinks.email);
+      setCopyStatus('Email copied to clipboard.');
+    } catch {
+      setCopyStatus('Clipboard access is unavailable. Use the email link above.');
+    }
+  };
+
   return (
     <SectionWrapper id="contact" title="Let&apos;s connect">
       <div className="contact-layout">
         <div className="contact-lead">
           <p className="display-copy">Let&apos;s build something <span>impactful.</span></p>
           <p className="body-copy">
-            I am available for internships, collaborations, and AI-backed product work. If you need a dependable developer for backend systems, AI integrations, cybersecurity-aware features, or full-stack solutions, let&apos;s connect.
+            I&apos;m pursuing software engineering internship and entry-level opportunities. If you&apos;re working on full-stack products, problem-solving tools, or thoughtful applications of AI, let&apos;s connect.
           </p>
-          <a href={`mailto:${socialLinks.email}`} className="button button-primary">Say hello <span>↗</span></a>
+          <div className="contact-cta-row">
+            <a href={`mailto:${socialLinks.email}`} className="button button-dark">Say hello <span>↗</span></a>
+            <button type="button" className="copy-email-button" onClick={copyEmail}><FiCopy /> Copy email</button>
+          </div>
+          <p className="copy-status" aria-live="polite">{copyStatus}</p>
         </div>
         <div className="contact-links">
           <a
@@ -39,6 +54,9 @@ const Contact = () => {
           >
             <FiGithub /><span><strong>GitHub</strong><small>See what I&apos;m building</small></span><b>↗</b>
           </a>
+          <div className="contact-link contact-location">
+            <FiMapPin /><span><strong>Location</strong><small>{socialLinks.location}</small></span>
+          </div>
         </div>
       </div>
     </SectionWrapper>

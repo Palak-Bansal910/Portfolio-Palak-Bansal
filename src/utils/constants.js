@@ -1,11 +1,11 @@
 export const navLinks = [
-  { href: '#home', label: 'Home' },
-  { href: '#about', label: 'About' },
-  { href: '#skills', label: 'Skills' },
-  { href: '#projects', label: 'Projects' },
-  { href: '#experience', label: 'Experience' },
-  { href: '#achievements', label: 'Achievements' },
-  { href: '#contact', label: 'Contact' },
+  { href: '#home', label: 'Home', hint: 'Spawn point' },
+  { href: '#about', label: 'About', hint: 'Character profile' },
+  { href: '#skills', label: 'Skills', hint: 'Inventory' },
+  { href: '#projects', label: 'Projects', hint: 'My builds' },
+  { href: '#experience', label: 'Experience', hint: 'Journey' },
+  { href: '#achievements', label: 'Awards', hint: 'Trophy room' },
+  { href: '#contact', label: 'Contact', hint: 'Connect' },
 ];
 
 export const socialLinks = {

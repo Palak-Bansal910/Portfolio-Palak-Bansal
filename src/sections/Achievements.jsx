@@ -5,6 +5,7 @@ import skyHackCertificate from '../../Certificates/Palak_8.pdf';
 import lorCertificate from '../../Certificates/LoR.pdf';
 import innovexCertificate from '../../Certificates/InnovexStorm.pdf';
 import cohortCertificate from '../../Certificates/Cohort Participation Certificate.pdf';
+import dsaCertificate from '../../Certificates/DSA Training Certificate.pdf';
 import powerBiCertificate from '../../Certificates/certificate.pdf';
 
 const achievements = [
@@ -28,7 +29,7 @@ const certificateCards = [
   { title: 'Letter of Recommendation', file: lorCertificate, type: 'pdf' },
   { title: 'Innovex Storm Hackathon', file: innovexCertificate, type: 'pdf' },
   { title: 'Cohort Series Competition', file: cohortCertificate, type: 'pdf' },
-  { title: 'DSA Placement Ready', file: '/certificates/DSA_Training_Certificate.pdf', type: 'pdf' },
+  { title: 'DSA Placement Ready', file: dsaCertificate, type: 'pdf' },
   { title: 'Power BI & Advanced Excel', file: powerBiCertificate, type: 'pdf' },
 ];
 
@@ -53,7 +54,7 @@ const Achievements = () => (
         {certificateCards.map((certificate, index) => (
           <a className="certificate-card" href={certificate.file} target="_blank" rel="noreferrer" key={certificate.title}>
             <div className={`certificate-preview ${certificate.type === 'image' ? 'certificate-image' : ''}`}>
-              {certificate.type === 'image' ? <img src={certificate.file} alt={`${certificate.title} certificate`} /> : <object data={`${certificate.file}#page=1&view=FitH`} type="application/pdf" aria-label={`${certificate.title} preview`}><span>PDF certificate</span></object>}
+              {certificate.type === 'image' ? <img src={certificate.file} alt={`${certificate.title} certificate`} loading="lazy" /> : <iframe src={`${certificate.file}#toolbar=0&navpanes=0&scrollbar=0&page=1`} title={`${certificate.title} certificate preview`} loading="lazy" />}
               <span className="certificate-open">View ↗</span>
             </div>
             <div className="certificate-card-footer"><span>0{index + 1}</span><strong>{certificate.title}</strong></div>

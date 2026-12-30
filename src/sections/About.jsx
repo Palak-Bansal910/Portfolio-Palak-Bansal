@@ -1,25 +1,29 @@
 import SectionWrapper from '../components/SectionWrapper.jsx';
 
-const About = () => {
-  return (
-    <SectionWrapper id="about" title="About me">
-      <div className="about-layout">
-        <div className="about-lead">
-          <p className="display-copy">I like turning complex ideas into <span>useful, thoughtful software.</span></p>
-          <p className="body-copy">I&apos;m a B.Tech Computer Science & Applied Mathematics student at Vivekananda Institute of Professional Studies, GGSIPU. I work across full-stack software engineering, machine learning workflows, RESTful APIs, and database-backed systems.</p>
-          <p className="body-copy">My projects span AI startup planning, NLP resume analysis, emergency healthcare navigation, satellite anomaly detection, energy forecasting, and DSA practice. I&apos;m seeking an SDE internship or entry-level role where I can keep building reliable, useful software.</p>
-        </div>
-        <div className="about-card">
-          <p className="card-label">Currently studying</p>
-          <h3>B.Tech in Computer Science & Applied Mathematics</h3>
-          <p className="muted">Vivekananda Institute of Professional Studies – Technical Campus, GGSIPU · 2024—2028</p>
-          <div className="card-rule" />
-          <p className="card-label">Relevant coursework</p>
-          <div className="focus-list"><span>DSA</span><span>OOP</span><span>DBMS</span><span>Operating Systems</span><span>Computer Networks</span><span>Probability & Statistics</span></div>
-        </div>
-      </div>
-    </SectionWrapper>
-  );
-};
+const personality = [
+  { title: 'Curious by default', detail: 'I keep following a question until the underlying system makes sense.' },
+  { title: 'Logic lover', detail: 'Algorithms and mathematical thinking help me break a big problem into smaller ones.' },
+  { title: 'Debugging enthusiast', detail: 'Finding the small cause behind the big symptom is part of the fun.' },
+  { title: 'Builder at heart', detail: 'I learn by taking ideas from the first sketch to a working project.' },
+  { title: 'Problem hunter', detail: 'I like understanding the constraints before reaching for a solution.' },
+  { title: 'Always experimenting', detail: 'Each build gives me another pattern, tool, or question to explore.' },
+];
+
+const About = () => (
+  <SectionWrapper id="about" title="Character profile">
+    <div className="about-heading">
+      <div><p className="section-eyebrow">PLAYER NOTES / NO. 01</p><h2 className="display-copy">Curious mind.<br /><em>Builder energy.</em></h2></div>
+      <p className="about-one-liner">Computer Science & Applied Mathematics undergrad focused on software engineering, practical products, and the logic behind them.</p>
+    </div>
+    <div className="personality-grid">
+      {personality.map((item, index) => (
+        <details className={`personality-tile personality-tile-${index + 1}`} key={item.title}>
+          <summary><span className="personality-index">0{index + 1}</span><strong>{item.title}</strong><span className="personality-toggle">+</span></summary>
+          <p>{item.detail}</p>
+        </details>
+      ))}
+    </div>
+  </SectionWrapper>
+);
 
 export default About;

@@ -7,6 +7,8 @@ import Skills from './sections/Skills.jsx';
 import Experience from './sections/Experience.jsx';
 import Achievements from './sections/Achievements.jsx';
 import Contact from './sections/Contact.jsx';
+import Stats from './sections/Stats.jsx';
+import CursorCompanion from './components/CursorCompanion.jsx';
 
 const App = () => {
   return (
@@ -14,6 +16,7 @@ const App = () => {
       <Navbar />
       <main>
         <Hero />
+        <Stats />
         <About />
         <Skills />
         <Projects />
@@ -22,6 +25,7 @@ const App = () => {
         <Contact />
       </main>
       <Footer />
+      <CursorCompanion />
     </div>
   );
 };
