@@ -14,5 +14,5 @@ export const socialLinks = {
   location: 'Gurgaon, Haryana, India',
   linkedin: 'https://www.linkedin.com/in/palak-bansal-bb3845349',
   github: 'https://github.com/Palak-Bansal910',
-  resume: '/Palak-Bansal-Resume.docx',
+  resume: '/Palak-Bansal-Resume.pdf',
 };
