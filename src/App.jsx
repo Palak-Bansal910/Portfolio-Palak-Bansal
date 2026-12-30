@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react';
 import Navbar from './components/Navbar.jsx';
 import Footer from './components/Footer.jsx';
 import Hero from './sections/Hero.jsx';
@@ -26,6 +27,7 @@ const App = () => {
       </main>
       <Footer />
       <CursorCompanion />
+      <Analytics />
     </div>
   );
 };
