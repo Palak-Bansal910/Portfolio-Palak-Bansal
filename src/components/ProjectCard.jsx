@@ -9,7 +9,7 @@ const ProjectCard = ({ project, onOpen, featured = false, index = 0 }) => {
     : {
         initial: { opacity: 0, y: 34, scale: 0.98 },
         whileInView: { opacity: 1, y: 0, scale: 1 },
-        viewport: { once: false, amount: 0.15 },
+        viewport: { once: false, amount: 0.05 },
         transition: { duration: 0.55, delay: (index % 3) * 0.07, ease: [0.2, 0.8, 0.2, 1] },
       };
 

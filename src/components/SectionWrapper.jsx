@@ -18,7 +18,7 @@ const SectionWrapper = ({ id, title, children }) => {
       <motion.div
         initial={reducedMotion ? false : { opacity: 0, y: 48, scale: 0.985 }}
         whileInView={reducedMotion ? undefined : { opacity: 1, y: 0, scale: 1 }}
-        viewport={{ once: false, amount: 0.15 }}
+        viewport={{ once: false, amount: 0.05 }}
         transition={{ duration: 0.65, ease: [0.2, 0.8, 0.2, 1] }}
         className="content-width"
       >
